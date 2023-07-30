@@ -1,0 +1,2 @@
+This wiki will give you information about the **Bromine Essentials** plugin!  
+If you see something that should be changed, please [open an issue](https://github.com/Venox-Network/bromine/issues/new/choose)
