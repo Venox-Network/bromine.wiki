@@ -13,7 +13,7 @@
 [starsImg]: https://img.shields.io/github/stars/Venox-Network/bromine?color=ffff00&label=Stars&logo=github&logoColor=ffff00
 [stars]: https://github.com/Venox-Network/bromine/stargazers
 
-> © 2023 **[srnyx](https://venox.network)**  
+> © 2023 **[Venox Network](https://venox.network)**  
 > Thank you for using our plugin
 >
 > **[Modrinth]** | **[Hangar]** | **[Spigot]** | **[Bukkit]** | **[GitHub]**
