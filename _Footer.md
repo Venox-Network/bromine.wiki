@@ -1,7 +1,7 @@
 [Modrinth]: https://modrinth.com/plugin/bromine
 [Hangar]: https://hangar.papermc.io/Venox/BromineEssentials
 [Spigot]: https://spigotmc.org/resources/102058
-[Bukkit]: https://dev.bukkit.org/projects/bromine-essentials
+[Bukkit]: https://dev.bukkit.org/projects/bromine
 [GitHub]: https://github.com/Venox-Network/bromine-essentials/releases
 
 [discordImg]: https://img.shields.io/discord/879734848946847774.svg?logo=discord&label=Discord&colorB=7289DA
